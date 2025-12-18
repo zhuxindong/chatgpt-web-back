@@ -18,8 +18,8 @@ export function defaultSetting(): UserState {
     userInfo: {
       avatar: 'https://im.geekcloud.cf/file/a1458af7daa4b627647ac.png',
       name: 'zhuxindong',
-      description: 'Star on <a href="https://github.com/zhuxindong/chatgpt-web" class="text-blue-500" target="_blank" >Github</a>',
-      donate: '<a href="https://im.geekcloud.cf/file/6b6087f8a88b99809c857.png" class="text-blue-500" target="_blank" >喜欢的话捐助一下吧</a>',
+      description: 'Star on <a href="https://github.com/zhuxindong/chatgpt-web-back" class="text-blue-500" target="_blank" >Github</a>',
+      donate: '<a href="https://github.com/zhuxindong/chatgpt-web-back" class="text-blue-500" target="_blank" >喜欢的话点个star吧</a>',
     },
   }
 }
